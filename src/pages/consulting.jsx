@@ -52,77 +52,76 @@ export default function Consulting() {
         <title>AI Systems Consulting - Shaun Hartman</title>
         <meta
           name="description"
-          content="I build the system around your AI agents so your team gets the speed without the mess: guardrails, written instructions, and sane orchestration."
+          content="Your team has AI tools and no clear plan. I help businesses figure out where AI actually helps, set it up safely, and get people using it."
         />
         <meta name="og:title" content="Shaun Hartman | AI Systems Consulting" />
         <meta name="og:image" content="/shaun-portrait.jpg" />
       </Head>
       <SimpleLayout
-        title="AI writes fast. Steering it, checking it, and keeping it safe is the hard part."
-        intro="I build the system around your AI agents, so your team gets the speed without the mess. For business owners who want results, and for engineering teams who want the details."
+        title="You have the AI tools. Now make them actually useful."
+        intro="Most teams I talk to bought the tools and aren't sure what to do next. I help small and mid-sized businesses find where AI really saves time, set it up so it's safe, and get your people using it."
       >
         <div className="space-y-20">
           <Section title="The problem">
             <div className="space-y-6 text-base text-zinc-600 dark:text-zinc-400">
               <p>
-                Getting an AI agent to produce work is now cheap. Knowing the
-                work is right is not. Teams end up reviewing piles of
-                plausible-looking output, repeating the same instructions in
-                every chat, and wondering what the agent is allowed to touch.
+                Everyone is told to &quot;use AI,&quot; and almost no one is
+                told how. So people try a chatbot, get a mixed result, and go
+                back to doing it the old way. Or they do use it, everyone
+                does it differently, and nobody is sure what&apos;s safe to
+                paste in.
               </p>
               <p>
-                More tools and bigger models don&apos;t fix that. What does is
-                the structure around the agent: what it knows, what it can do,
-                and how its work gets checked. That&apos;s what I build.
+                You don&apos;t need more tools or a bigger subscription. You
+                need AI that knows your business, a few clear rules, and a
+                plan for the work it should and shouldn&apos;t do. That&apos;s
+                what I set up.
               </p>
             </div>
           </Section>
-          <Offerings title="What I build">
+          <Offerings title="How I help">
             <Offering
-              title="Harnesses"
-              problem="So your agents stay on track and stay safe"
+              title="Teach it your business"
+              problem="So you stop getting generic answers"
             >
-              The setup around the model: short, human-written context it
-              loads as needed, a small set of tools, and permissions the agent
-              can&apos;t talk its way past. Safety lives in deny rules,
-              pre-tool hooks, CI, budgets, and stop conditions rather than in
-              hopeful instructions. On hard tasks, a separate evaluator checks
-              the worker&apos;s output.
+              AI is only as useful as what it knows about you. I gather your
+              documents, policies, and how you actually do things into one
+              place the AI can use, so it answers like someone who works
+              there. Your whole team uses the same source, so everyone gets
+              the same answer.
             </Offering>
             <Offering
-              title="Specs and skills"
-              problem="So your team stops re-explaining how you work"
+              title="Write down how your team works"
+              problem="So good results are repeatable"
             >
-              A spec states what must be true: inputs, outputs, edge cases,
-              and what is out of scope. A skill captures how your team does a
-              repeatable job and loads only when needed, so anyone, human or
-              agent, starts from the same page. Instructions alone don&apos;t
-              guarantee compliance, so I pair them with hooks and checks that
-              do.
+              When one person finds a prompt that works, it usually stays in
+              their head. I turn your best ways of doing things into short,
+              shared instructions anyone can use, whether that&apos;s
+              answering customers, scheduling, or writing up a report. New
+              hires get up to speed faster, and the work looks the same no
+              matter who does it.
             </Offering>
             <Offering
-              title="Multi-agent orchestration"
-              problem="So you add agents only where they pay off"
+              title="Set clear limits"
+              problem="So you can trust it"
             >
-              The default is one agent. Several agents help when work splits
-              cleanly: read and research in parallel, write in one place.
-              Sub-agents gather evidence and one agent decides and acts. Each
-              gets least-privilege access, fan-out is capped, and everything
-              leaves a shared trace you can inspect.
+              People get nervous about letting AI do real work, and they
+              should. I set up what it can do on its own, what needs a
+              person&apos;s approval, and what it never touches. Anything
+              important gets checked before it goes out. Your team works
+              faster and you stay in control.
+            </Offering>
+            <Offering
+              title="Know where to use it, and where not to"
+              problem="So you spend effort where it pays"
+            >
+              Not every task is worth automating. I help you pick the
+              repetitive, time-eating work that is, and leave the rest alone.
+              Start with one painful problem, prove it works, then add more.
+              Adding more AI doesn&apos;t help if your people can&apos;t keep
+              up with checking what it produces.
             </Offering>
           </Offerings>
-          <Section title="Before you scale">
-            <div className="space-y-6 text-base text-zinc-600 dark:text-zinc-400">
-              <p>
-                Agents amplify whatever they&apos;re dropped into. A codebase
-                with flaky tests or a slow build gets messier faster, so
-                build and tests come first. And the real ceiling on how many
-                agents you can run is how much output your people can
-                actually review. I size the system to that, not to what is
-                technically possible.
-              </p>
-            </div>
-          </Section>
           <ProofPoints title="Experience">
             <ProofPoint
               title="Knowledge base and scheduling integration for a small business"
@@ -136,11 +135,10 @@ export default function Consulting() {
               title="AI systems for software product teams"
               event="Clients and internal systems"
             >
-              Day to day, I build the structure around AI agents for software
-              teams: a library of reusable skills, agent workflows that take a
-              ticket through to a reviewed pull request, and written context
-              files that give agents and humans what they need to work
-              securely and without mistakes.
+              Day to day, I help software teams use AI agents safely and well:
+              shared written instructions, reusable workflows, and guardrails
+              that keep people and agents on the same page and working
+              without mistakes.
             </ProofPoint>
           </ProofPoints>
           <Section title="How it works">
