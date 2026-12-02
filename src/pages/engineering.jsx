@@ -57,8 +57,8 @@ export default function Engineering() {
         <meta name="og:image" content="/shaun-portrait.jpg" />
       </Head>
       <SimpleLayout
-        title="Engineering help with a set scope and a set price."
-        intro="So your team has a backlog that keeps growing, a codebase nobody wants to touch, or a project that needs one more senior engineer. I'm a full-stack engineer (React, Next.js, TypeScript, Node) with about ten years of agency work. I offer four packages, each with a defined scope, so you know what you get and what it costs before we start."
+        title="Engineering help with a set scope and a set timeline."
+        intro="So your team has a backlog that keeps growing, a codebase nobody wants to touch, or a project that needs one more senior engineer. I'm a full-stack engineer (React, Next.js, TypeScript, Node) with about ten years of agency work. I offer four packages, each with a defined scope, so you know what you get and how long it takes before we start."
       >
         <div className="space-y-20">
           <Section title="Who this is for">
@@ -83,29 +83,29 @@ export default function Engineering() {
               it. I read the code, run it, and look at how it is built and
               deployed. You get a written summary of how the system fits
               together, where it is fragile, and a prioritized list of what
-              to fix first. $1,500-2,500, done in 48 hours.
+              to fix first. Turnaround: 48 hours.
             </Offering>
             <Offering title="Legacy rescue and stabilization sprint">
               So a codebase that keeps breaking becomes one you can ship
               from. Two weeks on the worst problems: the bugs that keep
               coming back, the deploy that makes everyone nervous, the
               module nobody understands. We pick the targets on day one and
-              I tell you what I changed as I go. $3,500-6,000 for two
-              weeks.
+              I tell you what I changed as I go. Turnaround: two weeks.
             </Offering>
             <Offering title="Accessibility and Core Web Vitals pass">
               So your site works for everyone who visits it and doesn&apos;t
               make them wait. I audit against WCAG and fix what I find. Then
               I measure page speed with Core Web Vitals, fix the biggest
               items, and measure again. Accessibility comes first.
-              $3,000-5,500.
+              Turnaround depends on the size of the site, and I give you a
+              date when I scope it.
             </Offering>
             <Offering title="Fractional tech lead">
               So your team has someone setting standards without a
               full-time hire. About 10 hours a week: code review and
               mentoring through review, PR and QA standards, deploy
-              discipline, and covering when your lead is out.
-              $4,000-6,000 a month.
+              discipline, and covering when your lead is out. It runs for
+              as long as it helps.
             </Offering>
           </Offerings>
           <ProofPoints title="Experience">
@@ -129,7 +129,7 @@ export default function Engineering() {
               <p>
                 It starts with a free intro call to understand the problem.
                 If it&apos;s a fit, I&apos;ll scope it and give you a fixed
-                price for the package.
+                price and a date for the package.
               </p>
               <p>
                 If what you need is AI tooling set up for your team, that
