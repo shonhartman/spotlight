@@ -9,6 +9,7 @@ import {
 } from '@/social/SocialIcons'
 import { generateRssFeed } from '@/lib/generateRssFeed'
 import { getAllArticles } from '@/lib/getAllArticles'
+import { Button } from '@/components/Button'
 import {Slider} from '../components/Slider'
 import SocialLink from '@/social/SocialLink';
 import Article from '@/components/article/Article';
@@ -29,11 +30,11 @@ export default function Home({ articles }) {
     <>
       <Head>
         <title>
-          Shaun Hartman - Software engineer, musician, digital creator
+          Shaun Hartman - Senior software engineer, musician, digital creator
         </title>
         <meta
           name="description"
-          content="I’m Shaun, a software engineer at Big Human most of the time. When I'm not creating for clients, I'm creating for the world & enjoying my family."
+          content="I’m Shaun, a senior software engineer at Big Human most of the time. When I'm not creating for clients, I'm creating for the world & enjoying my family."
         />
       <meta name="og:title" content="Shaun Hartman | Creator" />
       <meta name="og:image" content="/shaun-portrait.jpg" />
@@ -46,11 +47,28 @@ export default function Home({ articles }) {
           Shaun Hartman - Creator
           </h1>
           <p className="mt-6 text-base text-zinc-600 dark:text-zinc-400">
-            I’m Shaun, a software engineer at Big Human and a life long creator.<br></br>
+            I’m Shaun, a senior software engineer at Big Human and a life long creator.<br></br>
             I like to rock. Whether on a stage, developing software, acting, or teaching Yoga. Count me in for 100%. 
             Technology has allowed me to expand indefinitely. So, maybe I can truly say 110% & beyond.
             I try to teach whenever called upon & learn whenever fortunate.
           </p>
+          {/* WORK WITH ME */}
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-6">
+            <div className="flex flex-col items-start gap-2">
+              <Button href="/engineering">Engineering</Button>
+              <p className="text-sm text-zinc-600 dark:text-zinc-400">
+                Fixed-scope engineering packages
+              </p>
+            </div>
+            <div className="flex flex-col items-start gap-2">
+              <Button href="/consulting" variant="secondary">
+                AI consulting
+              </Button>
+              <p className="text-sm text-zinc-600 dark:text-zinc-400">
+                Make your AI tools useful
+              </p>
+            </div>
+          </div>
           {/* SOCIAL LINKS */}
           <div className="mt-6 flex gap-6">
             <SocialLink
