@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Link from 'next/link'
 
 import { Card } from '@/components/Card'
 import { Section } from '@/components/Section'
@@ -151,6 +152,17 @@ export default function Consulting() {
               <p>
                 It starts with a free intro call to understand the problem.
                 If it&apos;s a fit, I&apos;ll scope it to your project.
+              </p>
+              <p>
+                If what you need is an engineer for your codebase, not AI
+                tooling, see the{' '}
+                <Link
+                  href="/engineering"
+                  className="text-zinc-800 underline dark:text-zinc-100"
+                >
+                  engineering page
+                </Link>
+                .
               </p>
             </div>
           </Section>
