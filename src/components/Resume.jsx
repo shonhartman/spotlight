@@ -11,7 +11,7 @@ export default function Resume() {
   let resume = [
     {
       company: 'Big Human',
-      title: 'Software Engineer',
+      title: 'Senior Software Engineer',
       logo: logoPlanetaria,
       start: '2022',
       end: {
