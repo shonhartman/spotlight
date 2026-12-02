@@ -5,6 +5,26 @@ import { Section } from '@/components/Section'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { Button } from '@/components/Button'
 
+function Offerings({ children, ...props }) {
+  return (
+    <Section {...props}>
+      <ul role="list" className="space-y-16">
+        {children}
+      </ul>
+    </Section>
+  )
+}
+
+function Offering({ title, problem, children }) {
+  return (
+    <Card as="li">
+      <Card.Title as="h3">{title}</Card.Title>
+      <Card.Eyebrow decorate>{problem}</Card.Eyebrow>
+      <Card.Description>{children}</Card.Description>
+    </Card>
+  )
+}
+
 function ProofPoints({ children, ...props }) {
   return (
     <Section {...props}>
@@ -32,39 +52,74 @@ export default function Consulting() {
         <title>AI Systems Consulting - Shaun Hartman</title>
         <meta
           name="description"
-          content="Practical AI consulting and automation for real operational problems — not AI strategy fluff."
+          content="I build the system around your AI agents so your team gets the speed without the mess: guardrails, written instructions, and sane orchestration."
         />
         <meta name="og:title" content="Shaun Hartman | AI Systems Consulting" />
         <meta name="og:image" content="/shaun-portrait.jpg" />
       </Head>
       <SimpleLayout
-        title="AI Systems Consulting: practical automation for real operational problems."
-        intro="I've become incredibly adept at helping businesses put AI to work on the tedious, specific problems that slow them down. If your team is drowning in repetitive questions, QA, or scheduling, that's exactly what I can help with."
+        title="AI writes fast. Steering it, checking it, and keeping it safe is the hard part."
+        intro="I build the system around your AI agents, so your team gets the speed without the mess. For business owners who want results, and for engineering teams who want the details."
       >
         <div className="space-y-20">
-          <Section title="What I can do for you">
+          <Section title="The problem">
             <div className="space-y-6 text-base text-zinc-600 dark:text-zinc-400">
               <p>
-                First of all, you&apos;re probably spending too much on premium AI
-                models and extra products, when what you really need is the
-                context that makes an AI agent stay on track. Most teams
-                don&apos;t need more tools. They need a little guidance to get
-                more out of what they already have. You probably need a system that anyone
-                can use and share across an organization, so that your agents
-                and most importantly, your people are all on the same page.
+                Getting an AI agent to produce work is now cheap. Knowing the
+                work is right is not. Teams end up reviewing piles of
+                plausible-looking output, repeating the same instructions in
+                every chat, and wondering what the agent is allowed to touch.
               </p>
               <p>
-                A lot of people are also nervous about configuring these
-                systems. With an agent running in a terminal, it&apos;s hard to
-                know what&apos;s safe, how much can be automated, and how much
-                needs your approval. I set these systems up so your people can
-                work autonomously inside a strong harness that keeps things
-                safe and secure.
+                More tools and bigger models don&apos;t fix that. What does is
+                the structure around the agent: what it knows, what it can do,
+                and how its work gets checked. That&apos;s what I build.
               </p>
+            </div>
+          </Section>
+          <Offerings title="What I build">
+            <Offering
+              title="Harnesses"
+              problem="So your agents stay on track and stay safe"
+            >
+              The setup around the model: short, human-written context it
+              loads as needed, a small set of tools, and permissions the agent
+              can&apos;t talk its way past. Safety lives in deny rules,
+              pre-tool hooks, CI, budgets, and stop conditions rather than in
+              hopeful instructions. On hard tasks, a separate evaluator checks
+              the worker&apos;s output.
+            </Offering>
+            <Offering
+              title="Specs and skills"
+              problem="So your team stops re-explaining how you work"
+            >
+              A spec states what must be true: inputs, outputs, edge cases,
+              and what is out of scope. A skill captures how your team does a
+              repeatable job and loads only when needed, so anyone, human or
+              agent, starts from the same page. Instructions alone don&apos;t
+              guarantee compliance, so I pair them with hooks and checks that
+              do.
+            </Offering>
+            <Offering
+              title="Multi-agent orchestration"
+              problem="So you add agents only where they pay off"
+            >
+              The default is one agent. Several agents help when work splits
+              cleanly: read and research in parallel, write in one place.
+              Sub-agents gather evidence and one agent decides and acts. Each
+              gets least-privilege access, fan-out is capped, and everything
+              leaves a shared trace you can inspect.
+            </Offering>
+          </Offerings>
+          <Section title="Before you scale">
+            <div className="space-y-6 text-base text-zinc-600 dark:text-zinc-400">
               <p>
-                From there, I automate the repetitive work that eats your
-                team&apos;s time. I can help with anything from solving one
-                painful problem to creating a full roadmap for your team.
+                Agents amplify whatever they&apos;re dropped into. A codebase
+                with flaky tests or a slow build gets messier faster, so
+                build and tests come first. And the real ceiling on how many
+                agents you can run is how much output your people can
+                actually review. I size the system to that, not to what is
+                technically possible.
               </p>
             </div>
           </Section>
@@ -78,23 +133,21 @@ export default function Consulting() {
               integration for the same small business.
             </ProofPoint>
             <ProofPoint
-              title="AI automation for software product teams"
+              title="AI systems for software product teams"
               event="Clients and internal systems"
             >
-              Day to day, I work with software product teams to reduce costs
-              and boost productivity significantly. I&apos;ve brought a ton of
-              AI value to clients, and internally by streamlining our systems
-              and creating documentation that gives AI agents and humans the
-              context they need to do effective work securely and without
-              mistakes.
+              Day to day, I build the structure around AI agents for software
+              teams: a library of reusable skills, agent workflows that take a
+              ticket through to a reviewed pull request, and written context
+              files that give agents and humans what they need to work
+              securely and without mistakes.
             </ProofPoint>
           </ProofPoints>
           <Section title="How it works">
             <div className="space-y-6 text-base text-zinc-600 dark:text-zinc-400">
               <p>
                 It starts with a free intro call to understand the problem.
-                If it&apos;s a fit, work is scoped project-by-project around
-                what needs solving.
+                If it&apos;s a fit, I&apos;ll scope it to your project.
               </p>
             </div>
           </Section>
