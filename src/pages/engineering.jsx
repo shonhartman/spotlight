@@ -71,10 +71,9 @@ export default function Engineering() {
               </p>
               <p>
                 I work mostly in JavaScript, TypeScript, React, Next.js and
-                Node, with Express, Postgres, Supabase and Firebase behind
-                them. I&apos;ve also spent years in WordPress, WooCommerce,
-                Shopify and Webflow, which is where a lot of agency work
-                lives.
+                Node. I also work with Express, Firebase, Postgres and
+                Supabase, and in WordPress, WooCommerce, Shopify and
+                Webflow, which is where a lot of agency work lives.
               </p>
             </div>
           </Section>
@@ -103,16 +102,16 @@ export default function Engineering() {
             </Offering>
             <Offering title="Fractional tech lead">
               So your team has someone setting standards without a
-              full-time hire. About 10 hours a week: code review, PR and QA
-              standards, architecture calls, and unblocking your
-              developers. $4,000-6,000 a month.
+              full-time hire. About 10 hours a week: code review and
+              mentoring through review, PR and QA standards, deploy
+              discipline, and covering when your lead is out.
+              $4,000-6,000 a month.
             </Offering>
           </Offerings>
           <ProofPoints title="Experience">
             <ProofPoint title="Rescuing a struggling B2B platform for equipment dealers">
-              The platform had a long bug backlog and was hard to change. I
-              cleared the backlog, rebuilt the platform, and built a
-              configurator on top of it.
+              The platform had a long bug backlog. I cleared the backlog,
+              rebuilt the platform, and helped architect a configurator.
             </ProofPoint>
             <ProofPoint title="De facto tech lead on agency client teams">
               On client teams at an agency, I led as de facto tech lead. I
